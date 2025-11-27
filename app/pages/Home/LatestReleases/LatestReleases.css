@@ -1,0 +1,11 @@
+.swiper-custom-prev,
+.swiper-custom-next {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.swiper-custom-prev.swiper-button-disabled,
+.swiper-custom-next.swiper-button-disabled {
+    cursor: not-allowed;
+    color: grey !important;   /* Arrow turns red */
+}

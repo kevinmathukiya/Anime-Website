@@ -1,0 +1,42 @@
+
+
+.latestReleasesSection {
+  padding: 2rem;
+  max-width: 1500px;
+  height: 500px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+
+  .latestReleasesTitleArrowsDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+    .sectionTitle {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--label-primary, #0E0E0E);
+    }
+  }
+
+}
+
+.swiperContainer {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.swiperSlide {
+  background-position: center;
+  background-size: cover;
+  width: 900px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+

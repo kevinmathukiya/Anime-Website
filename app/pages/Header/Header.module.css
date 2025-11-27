@@ -1,0 +1,28 @@
+.headerContainer{
+
+    .dropdownOptionDiv {
+        background-color: var(--brand-tertiary);
+    }
+
+    .dropdownOptionDiv a:hover {
+        color: var(--bg-secondary-color) ;
+    }
+
+    .logoContainer{
+       svg{
+           height: 50px;
+           width: 50px;
+       }
+    }
+
+    getStartedButton{
+        background-color: var(--button-bg-color);
+
+        :hover{
+            color: var(--bg-secondary-color) ;
+        }
+    }
+    button{
+        cursor: pointer;
+    }
+}
